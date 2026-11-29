@@ -1,94 +1,102 @@
+
 <!DOCTYPE html>
 <html lang="so">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Uska Electronic and Printing Center — dayactirka telefoonada iyo computerada, printing iyo adeegyo kale.">
-<title>Uska Electronic and Printing Center</title>
+<title>USKA Electronic & Printing Center</title>
 <style>
-:root{--navy:#10243a;--blue:#1464a5;--cyan:#19b6c9;--ink:#182536;--muted:#657487;--paper:#f4f8fb;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #07172730}
-.nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:800;letter-spacing:.2px;font-size:17px}.brand span{color:#49d5df}
-nav{display:flex;align-items:center;gap:20px}nav a{color:#eaf5ff;text-decoration:none;font-size:14px}
-.lang{border:1px solid #78b8d9;background:transparent;color:white;border-radius:22px;padding:8px 13px;cursor:pointer}
-.hero{background:linear-gradient(125deg,#10243a 0%,#14588b 60%,#13a6b7 120%);color:white;padding:82px 22px 88px}
-.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:40px}
-.eyebrow{color:#8ee9ed;text-transform:uppercase;font-weight:bold;letter-spacing:2px;font-size:12px}
-h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:14px 0 18px}
-.hero p{max-width:620px;color:#e1f0f8;font-size:18px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-block;padding:12px 19px;border-radius:8px;text-decoration:none;font-weight:bold}
-.primary{background:#22c2ce;color:#062b3c}.secondary{border:1px solid #c4e8f2;color:white}
-.hero-art{border:1px solid #ffffff35;background:#ffffff12;border-radius:22px;padding:28px;text-align:center}
-.hero-art .big{font-size:78px}.hero-art strong{display:block;font-size:21px}.hero-art small{color:#d3eff5}
-section{padding:66px 22px}.wrap{max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:34px}
-.section-head h2{font-size:32px;margin:0 0 8px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{background:white;border:1px solid #e1eaf0;border-radius:14px;padding:24px;box-shadow:0 8px 24px #193b5510}
-.service .icon{font-size:30px}.service h3{margin:12px 0 6px;color:var(--navy)}.service p{margin:0;color:var(--muted);font-size:14px}
-.about{background:white}.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-.about-panel{background:linear-gradient(145deg,#e8f8fa,#eaf1fb);border-radius:18px;padding:30px}
-.about-panel .symbol{font-size:64px}.about h2{font-size:31px;color:var(--navy);margin-top:0}
-.points{padding:0;list-style:none}.points li{margin:10px 0}.points li:before{content:"✓";color:#0796a6;font-weight:bold;margin-right:10px}
-.contact{background:#10243a;color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#c8d9e5}
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:760px;margin:auto}
-.contact-card{border:1px solid #ffffff30;background:#ffffff0c;border-radius:12px;padding:20px}
-.contact-card small{color:#a9d6e4}.contact-card a{color:white;text-decoration:none;font-size:20px;font-weight:bold;display:block;margin-top:5px}
-footer{background:#0a1929;color:#b9c8d5;text-align:center;padding:20px;font-size:13px}
-@media(max-width:760px){nav a{display:none}.hero-inner,.about-inner{grid-template-columns:1fr}.hero{padding:58px 20px}.hero-art{max-width:420px}.grid{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.grid,.contact-grid{grid-template-columns:1fr}.brand{font-size:14px}section{padding:50px 18px}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#07152f;color:#fff;line-height:1.7}
+header{background:#031027;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+.brand{font-size:20px;font-weight:bold}
+.brand span{color:#36c5c6}
+button,a{cursor:pointer}
+.lang{background:transparent;color:white;border:1px solid #36c5c6;padding:10px 18px;border-radius:25px;font-size:15px}
+.hero{padding:75px 6%;background:linear-gradient(130deg,#06152e,#092b60)}
+.hero small{color:#48c7c8;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(35px,6vw,58px);line-height:1.15;max-width:750px;margin:20px 0}
+.hero p{font-size:19px;max-width:700px;color:#d8e5f5}
+.btn{display:inline-block;text-decoration:none;padding:13px 23px;border-radius:12px;font-weight:bold;margin:8px 8px 8px 0}
+.primary{background:#087d80;color:white}
+.secondary{border:1px solid #7895b5;color:white}
+section{padding:55px 6%}
+h2{font-size:30px;margin-bottom:5px}
+.muted{color:#b5c5d8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+.card{background:#102746;border:1px solid #294461;padding:24px;border-radius:16px}
+.card .icon{font-size:35px}
+.card h3{margin:8px 0}
+.about{background:#0c2140}
+.contact{background:#06152e}
+.contactbox{background:#102746;padding:25px;border-radius:16px;margin-top:20px}
+.number{font-size:21px;font-weight:bold;color:#4bd1ce}
+footer{text-align:center;padding:25px;background:#020b1b;color:#aabbd0}
 </style>
 </head>
 <body>
-<header><div class="nav">
-  <div class="brand">USKA <span>Electronic</span> & Printing Center</div>
-  <nav><a href="#home" data-so="Bogga hore" data-en="Home">Bogga hore</a><a href="#services" data-so="Adeegyada" data-en="Services">Adeegyada</a><a href="#about" data-so="Nagu saabsan" data-en="About">Nagu saabsan</a><a href="#contact" data-so="Xiriir" data-en="Contact">Xiriir</a></nav>
-  <button class="lang" id="langBtn" type="button">English</button>
-</div></header>
+
+<header>
+<div class="brand">USKA <span>Electronic</span> & Printing Center</div>
+<button class="lang" onclick="toggleLang()" id="langBtn">English</button>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="hero-inner">
-  <div>
-    <div class="eyebrow" data-so="Adeeg tayo leh iyo kalsooni" data-en="Quality service you can trust">Adeeg tayo leh iyo kalsooni</div>
-    <h1 data-so="Xalkaaga elektaroonigga iyo daabacaadda" data-en="Your electronics and printing solution">Xalkaaga elektaroonigga iyo daabacaadda</h1>
-    <p data-so="Ku soo dhowow Uska Electronic and Printing Center. Waxaan bixinnaa adeegyo dayactir telefoon iyo computer, daabacaad, iyo adeegyo kale oo elektaroonig ah." data-en="Welcome to Uska Electronic and Printing Center. We provide phone and computer repair, printing, and other electronic services.">Ku soo dhowow Uska Electronic and Printing Center. Waxaan bixinnaa adeegyo dayactir telefoon iyo computer, daabacaad, iyo adeegyo kale oo elektaroonig ah.</p>
-    <div class="actions"><a class="btn primary" href="#contact" data-so="Nala soo xiriir" data-en="Contact us">Nala soo xiriir</a><a class="btn secondary" href="#services" data-so="Eeg adeegyada" data-en="View services">Eeg adeegyada</a></div>
-  </div>
-  <div class="hero-art"><div class="big">📱 💻 🖨️</div><strong>USKA Electronic & Printing</strong><small data-so="Dayactir • Daabacaad • Taageero" data-en="Repair • Printing • Support">Dayactir • Daabacaad • Taageero</small></div>
-</div></section>
-<section id="services"><div class="wrap">
-  <div class="section-head"><h2 data-so="Adeegyadayada" data-en="Our Services">Adeegyadayada</h2><p data-so="Adeegyo kala duwan oo hal meel ah." data-en="A range of services in one place.">Adeegyo kala duwan oo hal meel ah.</p></div>
-  <div class="grid">
-    <article class="service"><div class="icon">📱</div><h3 data-so="Dayactirka telefoonada" data-en="Mobile phone repair">Dayactirka telefoonada</h3><p data-so="Cilad-baaris iyo dayactirka telefoonada, oo ay ku jiraan Samsung, Tecno iyo Infinix." data-en="Phone diagnostics and repairs, including Samsung, Tecno and Infinix.">Cilad-baaris iyo dayactirka telefoonada, oo ay ku jiraan Samsung, Tecno iyo Infinix.</p></article>
-    <article class="service"><div class="icon">🖥️</div><h3 data-so="Dayactirka computerada" data-en="Computer repair">Dayactirka computerada</h3><p data-so="Rakibidda Windows, drivers iyo xalinta ciladaha computerada. Adeeg guriga laguugu qaban karo marka la isku raaco." data-en="Windows installation, drivers and computer troubleshooting. Home service can be arranged.">Rakibidda Windows, drivers iyo xalinta ciladaha computerada. Adeeg guriga laguugu qaban karo marka la isku raaco.</p></article>
-    <article class="service"><div class="icon">🖨️</div><h3 data-so="Daabacaad" data-en="Printing">Daabacaad</h3><p data-so="Adeegyada daabacaadda dukumentiyada iyo waraaqaha." data-en="Printing services for documents and papers.">Adeegyada daabacaadda dukumentiyada iyo waraaqaha.</p></article>
-    <article class="service"><div class="icon">🛠️</div><h3 data-so="Beddelka shaashadda" data-en="Screen replacement">Beddelka shaashadda</h3><p data-so="Beddelidda shaashadaha telefoonada iyadoo lagu salaynayo model-ka iyo helitaanka qaybta." data-en="Phone screen replacement depending on the model and parts availability.">Beddelidda shaashadaha telefoonada iyadoo lagu salaynayo model-ka iyo helitaanka qaybta.</p></article>
-    <article class="service"><div class="icon">🎙️</div><h3 data-so="Duubista Qur’aanka iyo axaadiista" data-en="Qur’an and Hadith recording">Duubista Qur’aanka iyo axaadiista</h3><p data-so="Adeegyada duubista Qur’aanka Kariimka ah iyo axaadiista." data-en="Recording services for the Holy Qur’an and Hadith.">Adeegyada duubista Qur’aanka Kariimka ah iyo axaadiista.</p></article>
-    <article class="service"><div class="icon">🔧</div><h3 data-so="Taageero farsamo" data-en="Technical support">Taageero farsamo</h3><p data-so="La-talin iyo caawimaad ku saabsan qalabka elektaroonigga." data-en="Guidance and assistance with electronic devices.">La-talin iyo caawimaad ku saabsan qalabka elektaroonigga.</p></article>
-  </div>
-</div></section>
-<section class="about" id="about"><div class="wrap about-inner">
-  <div><h2 data-so="Nagu saabsan" data-en="About Us">Nagu saabsan</h2><p data-so="Uska Electronic and Printing Center waa xarun bixisa adeegyada elektaroonigga, dayactirka qalabka iyo daabacaadda. Ujeeddadeennu waa inaan macaamiisha siino adeeg hufan oo la isku halayn karo." data-en="Uska Electronic and Printing Center provides electronics, device repair and printing services. Our aim is to offer customers clear and dependable service.">Uska Electronic and Printing Center waa xarun bixisa adeegyada elektaroonigga, dayactirka qalabka iyo daabacaadda. Ujeeddadeennu waa inaan macaamiisha siino adeeg hufan oo la isku halayn karo.</p><ul class="points"><li data-so="Adeegyo elektaroonig iyo daabacaad" data-en="Electronics and printing services">Adeegyo elektaroonig iyo daabacaad</li><li data-so="La xiriir si aad u ogaato qiimaha iyo waqtiga adeegga" data-en="Contact us for service pricing and timing">La xiriir si aad u ogaato qiimaha iyo waqtiga adeegga</li></ul></div>
-  <div class="about-panel"><div class="symbol">⚙️</div><h3 data-so="Adeeggaaga ayaan mudnaanta siinnaa" data-en="Your service matters to us">Adeeggaaga ayaan mudnaanta siinnaa</h3><p data-so="Nala soo xiriir si aan kaaga caawinno adeegga aad u baahan tahay." data-en="Get in touch and tell us what service you need.">Nala soo xiriir si aan kaaga caawinno adeegga aad u baahan tahay.</p></div>
-</div></section>
-<section class="contact" id="contact"><div class="wrap">
-  <div class="section-head"><h2 data-so="Nala soo xiriir" data-en="Contact Us">Nala soo xiriir</h2><p data-so="Wac ama WhatsApp noogu soo dir fariin." data-en="Call or send us a message on WhatsApp.">Wac ama WhatsApp noogu soo dir fariin.</p></div>
-  <div class="contact-grid">
-    <div class="contact-card"><small data-so="Telefoonka 1" data-en="Phone 1">Telefoonka 1</small><a href="tel:+252618701020">618 701 020</a><a href="https://wa.me/252618701020" target="_blank" rel="noopener">WhatsApp ↗</a></div>
-    <div class="contact-card"><small data-so="Telefoonka 2" data-en="Phone 2">Telefoonka 2</small><a href="tel:+252628890479">628 890 479</a><a href="https://wa.me/252628890479" target="_blank" rel="noopener">WhatsApp ↗</a></div>
-  </div>
-</div></section>
+<section class="hero">
+<small data-so="ADEEG TAYO LEH IYO KALSOONI" data-en="QUALITY SERVICE YOU CAN TRUST">ADEEG TAYO LEH IYO KALSOONI</small>
+<h1 data-so="Xalkaaga elektaroonigga iyo daabacaadda" data-en="Your Electronics and Printing Solution">Xalkaaga elektaroonigga iyo daabacaadda</h1>
+<p data-so="Ku soo dhawoow Uska Electronic and Printing Center. Waxaan bixinnaa adeegyo dayactir telefoon iyo computer, daabacaad iyo adeegyo kale oo elektaroonig ah." data-en="Welcome to Uska Electronic and Printing Center. We provide phone and computer repairs, printing and other electronic services.">Ku soo dhawoow Uska Electronic and Printing Center. Waxaan bixinnaa adeegyo dayactir telefoon iyo computer, daabacaad iyo adeegyo kale oo elektaroonig ah.</p>
+<a class="btn primary" href="#contact" data-so="Nala soo xiriir" data-en="Contact Us">Nala soo xiriir</a>
+<a class="btn secondary" href="#services" data-so="Eeg adeegyada" data-en="Our Services">Eeg adeegyada</a>
+</section>
+
+<section id="services">
+<h2 data-so="Adeegyadayada" data-en="Our Services">Adeegyadayada</h2>
+<p class="muted" data-so="Adeeg tayo leh oo lagu kalsoonaan karo." data-en="Professional and reliable services.">Adeeg tayo leh oo lagu kalsoonaan karo.</p>
+<div class="grid">
+<div class="card"><div class="icon">📱</div><h3 data-so="Dayactirka telefoonada" data-en="Mobile Phone Repair">Dayactirka telefoonada</h3><p data-so="Cilad-bixinta iyo dayactirka telefoonada kala duwan." data-en="Troubleshooting and repair for different mobile phones.">Cilad-bixinta iyo dayactirka telefoonada kala duwan.</p></div>
+<div class="card"><div class="icon">💻</div><h3 data-so="Dayactirka Computers-ka" data-en="Computer Repair">Dayactirka Computers-ka</h3><p data-so="Windows, software, drivers iyo cilad-bixinta computers-ka." data-en="Windows installation, software, drivers and computer troubleshooting.">Windows, software, drivers iyo cilad-bixinta computers-ka.</p></div>
+<div class="card"><div class="icon">🖨️</div><h3 data-so="Daabacaadda" data-en="Printing Services">Daabacaadda</h3><p data-so="Daabacaadda dukumentiyada iyo adeegyada printing-ka." data-en="Document printing and other printing services.">Daabacaadda dukumentiyada iyo adeegyada printing-ka.</p></div>
+<div class="card"><div class="icon">📲</div><h3 data-so="Beddelka Shaashadaha" data-en="Screen Replacement">Beddelka Shaashadaha</h3><p data-so="Beddelidda shaashadaha telefoonada." data-en="Mobile phone screen replacement.">Beddelidda shaashadaha telefoonada.</p></div>
+<div class="card"><div class="icon">📖</div><h3 data-so="Duubista Qur'aanka iyo Axaaadiithta" data-en="Quran and Hadith Recording">Duubista Qur'aanka iyo Axaaadiithta</h3><p data-so="Adeegyada duubista Qur'aanka Kariimka ah iyo Axaaadiithta." data-en="Recording services for the Holy Quran and Hadith.">Adeegyada duubista Qur'aanka Kariimka ah iyo Axaaadiithta.</p></div>
+<div class="card"><div class="icon">🔧</div><h3 data-so="Adeegyo Elektaroonig ah" data-en="Electronic Services">Adeegyo Elektaroonig ah</h3><p data-so="Cilad-bixin iyo adeegyo farsamo oo elektaroonig ah." data-en="Electronic troubleshooting and technical services.">Cilad-bixin iyo adeegyo farsamo oo elektaroonig ah.</p></div>
+</div>
+</section>
+
+<section class="about">
+<h2 data-so="Nagu saabsan" data-en="About Us">Nagu saabsan</h2>
+<p data-so="Uska Electronic and Printing Center waa xarun bixisa adeegyo dayactir, daabacaad iyo xalal elektaroonig ah. Ujeeddadeennu waa adeeg tayo leh, kalsooni iyo qanacsanaanta macaamiisha." data-en="Uska Electronic and Printing Center provides repair, printing and electronic solutions. Our goal is quality service, trust and customer satisfaction.">Uska Electronic and Printing Center waa xarun bixisa adeegyo dayactir, daabacaad iyo xalal elektaroonig ah. Ujeeddadeennu waa adeeg tayo leh, kalsooni iyo qanacsanaanta macaamiisha.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2 data-so="Nala soo xiriir" data-en="Contact Us">Nala soo xiriir</h2>
+<p class="muted" data-so="Nala soo xiriir si aad u hesho adeeg ama macluumaad dheeraad ah." data-en="Contact us for services or more information.">Nala soo xiriir si aad u hesho adeeg ama macluumaad dheeraad ah.</p>
+<div class="contactbox">
+<p>📞 <span class="number">618701020</span></p>
+<a class="btn primary" href="https://wa.me/252618701020" target="_blank">WhatsApp 1</a>
+<hr>
+<p>📞 <span class="number">628890479</span></p>
+<a class="btn primary" href="https://wa.me/252628890479" target="_blank">WhatsApp 2</a>
+</div>
+</section>
 </main>
-<footer>© <span id="year"></span> Uska Electronic and Printing Center. <span data-so="Xuquuqda way dhowran tahay." data-en="All rights reserved.">Xuquuqda way dhowran tahay.</span></footer>
+
+<footer>
+<strong>USKA Electronic & Printing Center</strong>
+<p>Quality • Trust • Professional Service</p>
+<p>© 2026 USKA. All Rights Reserved.</p>
+</footer>
+
 <script>
-let lang='so';
-document.getElementById('langBtn').addEventListener('click',()=>{
-  lang=lang==='so'?'en':'so';
-  document.documentElement.lang=lang;
-  document.querySelectorAll('[data-so][data-en]').forEach(el=>el.textContent=el.dataset[lang]);
-  document.getElementById('langBtn').textContent=lang==='so'?'English':'Af-Soomaali';
+let english=false;
+function toggleLang(){
+english=!english;
+document.documentElement.lang=english?"en":"so";
+document.querySelectorAll("[data-so]").forEach(el=>{
+el.textContent=english?el.dataset.en:el.dataset.so;
 });
-document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById("langBtn").textContent=english?"Somali":"English";
+}
 </script>
-</body></html>
+</body>
+</html>
